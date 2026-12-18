@@ -12,7 +12,7 @@
   },
   "devDependencies": {
     "typescript": "~5.9.3",
-    "vite": "^7.3.7"
+    "vite": "^7.3.8"
   },
   "dependencies": {
     "acorn": "^8.19.0",
